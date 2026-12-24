@@ -32,7 +32,9 @@ The lite edition is the checklist and the format. The full **Character Consisten
 - Anchor prompt templates for Veo/Flow, Kling, Runway and Flux/Midjourney.
 - The multimodal drift-audit protocol (Step 2.5 + vision audit) and the version-bump rules.
 
-→ **Full version (affiliate link): https://www.agensi.io/r/DUYLAM** (store: Duy Lam)
+→ **Full version (affiliate link): https://www.agensi.io/r/DUYLAM?to=/skills/character-consistency-lock&utm_source=github** (store: Duy Lam)
+
+_Disclosure: The link above is an affiliate link — I may earn a commission if you purchase through it, at no extra cost to you._
 
 It chains with the store's other video skills: Faceless Retention Director (pacing) → Character Consistency Lock → AI Video Budget Router (credits) → Reused-Content Shield (cross-channel reuse).
 
